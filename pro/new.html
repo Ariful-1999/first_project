@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f3f4f6;
+    font-family: Arial, sans-serif;
+  }
+
+  .progress-container {
+    position: relative;
+    width: 180px;
+    height: 180px;
+  }
+
+  svg {
+    transform: rotate(-90deg);
+  }
+
+  .bg {
+    fill: none;
+    stroke: #e5e7eb;
+    stroke-width: 14;
+  }
+
+  .progress {
+    fill: none;
+    stroke: #4f46e5;
+    stroke-width: 14;
+    stroke-linecap: round;
+    stroke-dasharray: 439.8;
+    stroke-dashoffset: 439.8;
+    animation: progressAnimation 2s ease-out forwards;
+  }
+
+  @keyframes progressAnimation {
+    from {
+      stroke-dashoffset: 439.8;
+    }
+    to {
+      stroke-dashoffset: 131.94; /* 70% */
+    }
+  }
+
+  .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    font-weight: bold;
+    color: #111827;
+  }
+</style>
+</head>
+<body>
+
+<div class="progress-container">
+  <svg width="180" height="180">
+    <circle class="bg" cx="90" cy="90" r="70"></circle>
+    <circle class="progress" cx="90" cy="90" r="70"></circle>
+  </svg>
+  <div class="text">70%</div>
+</div>
+
+</body>
+</html>

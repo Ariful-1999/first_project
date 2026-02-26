@@ -1,0 +1,58 @@
+.hero{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+}
+.c1{
+    font-size: 70px;
+}
+
+.c2{
+   
+}
+.c3{
+    width: 200px;
+    height: 200px;
+    border: 5px solid black;
+    border-radius: 50%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 70px;
+    font-size: 30px;
+    color: orangered
+}
+
+.left{
+    width: 100%;
+}
+.right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    width: 100%;
+}
+
+.container-fluid{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.pricing-card {
+      border-radius: 15px;
+      transition: 0.3s ease;
+    }
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+    .price {
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .popular {
+      border: 2px solid #0d6efd;
+    }
